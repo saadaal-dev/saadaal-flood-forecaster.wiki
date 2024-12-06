@@ -2,3 +2,4 @@
 - [ ] Crontab to fetch regularly historical data to retrain the ML model
 - [ ] Alerting module
 - [ ] Crontab to run alerting module (that also fetches forecast data for inference)
+- [ ] Check how to store password: Hash in `config.ini`?
