@@ -1,6 +1,8 @@
 # To Do
 
 - [ ] Client module/command-line tool
+  - [ ] data management
+  - [x] ML pipeline
 - [ ] Alerting module
 - [ ] Crontab to fetch daily river data and insert to db.
 - [ ] Crontab to fetch regularly historical data to retrain the ML model. Decide how regular (configurable with cli?)
