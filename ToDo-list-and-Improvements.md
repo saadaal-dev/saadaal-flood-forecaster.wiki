@@ -1,8 +1,9 @@
 # To Do
 
 - [ ] Client module/command-line tool
-  - [ ] data management
+  - [ ] database management
   - [x] ML pipeline
+  - [ ] configure alerting
 - [ ] Alerting module
 - [ ] Crontab to fetch daily river data and insert to db.
 - [ ] Crontab to fetch regularly historical data to retrain the ML model. Decide how regular (configurable with cli?)
@@ -12,11 +13,10 @@
 - [ ] generalize data load (support csv / db)
 
 
-
 # Improvements
 
 - Fetch historical data from Swalim API. Find exact endpoint in: https://snrfa.faoswalim.org/stations/
 - Change how to store password: Hash in `config.ini`?
 - ConfigParser object is used in ML pipeline, need to use encapsulated getters instead of raw object (refactor needed)
 - station metadata to be aligned (raw data)
-- 
+- logging mechanism with different levels by configuration
