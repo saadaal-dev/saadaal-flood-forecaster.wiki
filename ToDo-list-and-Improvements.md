@@ -11,6 +11,7 @@
 - [ ] Insert CSV data into `postgres.flood_forecaster.historical_river_level` for every station needed
 - [ ] Write documentation (wiki and readme)
 - [ ] generalize data load (support csv / db)
+- [ ] clean imports and use absoluts
 
 
 # Improvements
