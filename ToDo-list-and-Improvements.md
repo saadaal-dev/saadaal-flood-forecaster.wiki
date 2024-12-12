@@ -7,9 +7,14 @@
 - [ ] Crontab to run alerting module (that also fetches forecast data on the fly for inference)
 - [ ] Insert CSV data into `postgres.flood_forecaster.historical_river_level` for every station needed
 - [ ] Write documentation (wiki and readme)
+- [ ] generalize data load (support csv / db)
+
 
 
 # Improvements
 
 - Fetch historical data from Swalim API. Find exact endpoint in: https://snrfa.faoswalim.org/stations/
 - Change how to store password: Hash in `config.ini`?
+- ConfigParser object is used in ML pipeline, need to use encapsulated getters instead of raw object (refactor needed)
+- station metadata to be aligned (raw data)
+- 
