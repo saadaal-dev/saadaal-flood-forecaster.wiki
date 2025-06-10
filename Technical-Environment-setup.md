@@ -13,5 +13,7 @@ While not required, we can access the VM and postgres by following the below ste
 Use postgresql://postgres:{POSTGRES_PASSWORD}@68.183.13.232:5432/postgres
 For password, contact Yash Agarwalla
 
-
+## Repo setup in the Shaqodoon server
+The repo is set up in the path: /root/workv3/saadaal-flood-forecaster
+Since, we have git installed in the server, we can just pull the lastest changes as required.
  
