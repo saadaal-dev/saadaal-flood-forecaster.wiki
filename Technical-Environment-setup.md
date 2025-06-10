@@ -1,8 +1,17 @@
 Old setup link: https://amadeus.atlassian.net/wiki/x/VV4ZiQ
 
-When working with Amadeus provided laptop:
+Because of security reasons, we cannot connect to the Shaqodoon server using Amadeus network/ VPN. Please use your personal hotspot to connect.
+
+While not required, we can access the VM and postgres by following the below steps. Additionally, if you just want to see their data and scripts, feel free to ask Yash Agarwalla for the /home and /root backup. 
+## The access to VM
 - Install Jupyter Notebook
-- Disconnect from Amadeus network and make sure VPN is disconnected. Use your personal hotspot to connect.
 - Open terminal in Jupyter Notebook and target the Shaqodoon server 
    ```ssh root@68.183.13.232```
-- For password: Ask ....
+- For password: Ask Yash Agarwalla
+
+## Access to the Postgres
+Use postgresql://postgres:{POSTGRES_PASSWORD}@68.183.13.232:5432/postgres
+For password, contact Yash Agarwalla
+
+
+ 
