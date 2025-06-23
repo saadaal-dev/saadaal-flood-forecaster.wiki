@@ -1,5 +1,3 @@
-Old setup link: https://amadeus.atlassian.net/wiki/x/VV4ZiQ
-
 ## Accessing Shaqodoon server
 While not required, we can access the VM and postgres by following the below steps. Additionally, if you just want to see their data and scripts, feel free to ask Yash Agarwalla for the /home and /root backup. Because of security reasons, we cannot connect to the Shaqodoon server using Amadeus network/ VPN. Please use your personal hotspot to connect.
  
